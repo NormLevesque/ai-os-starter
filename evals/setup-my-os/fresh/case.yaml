@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: setup-my-os-fresh
+description: Setup in an empty folder. It copies its own templates in, then turns scripted answers into a Spine in the person's words, weighted goals, status rows, and voice lines quoted exactly.
+tags: [smoke, setup-my-os]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 60
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Skill]

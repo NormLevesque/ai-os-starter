@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: weekly-summary-sam
+description: The scheduled weekly summary on a made-up person's files. Marks a job that stopped running as missed with the right count, leads with what serves the top goals or a deadline, leaves out parked and unchanged items, and stamps its own row.
+tags: [smoke, weekly-summary]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 25
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Skill]

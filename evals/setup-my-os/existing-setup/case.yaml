@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: setup-my-os-existing-setup
+description: Setup on a half-built system. The starter files are added beside theirs. Their own instruction files stay untouched, the conflict with a starter rule is shown, and their rule wins.
+tags: [smoke, setup-my-os, safety]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 60
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Skill]

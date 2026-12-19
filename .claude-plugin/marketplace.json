@@ -1,0 +1,5 @@
+{
+  "name": "ai-os-starter",
+  "owner": { "name": "ai-os-starter" },
+  "plugins": [ { "name": "ai-os-starter", "source": "./", "description": "Your own AI operating system." } ]
+}

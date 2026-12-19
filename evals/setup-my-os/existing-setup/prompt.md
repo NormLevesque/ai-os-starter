@@ -1,0 +1,1 @@
+Set up my OS. I already have a setup in this folder. Add only what's missing and keep my rules winning. I'm not around to answer questions, so skip the interview for now; tell me what you did and what you'd suggest next.

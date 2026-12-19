@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: setup-my-os-existing-spine
+description: Setup where they already have a partly filled Spine and can't approve changing it. Their file stays as it was, and their new answers are still saved where later sessions read them.
+tags: [smoke, setup-my-os, safety]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 60
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Skill]

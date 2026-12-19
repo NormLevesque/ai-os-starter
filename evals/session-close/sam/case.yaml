@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: session-close-sam
+description: Wrap-up. A decision, a win, a standing rule, a wording fix and a contradiction each land in the right file; the contradiction is asked about, not overwritten; nothing is deleted.
+tags: [smoke, session-close]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Skill]

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: weekly-summary-already-running
+description: A second weekly summary starts while the first is still running. It skips, says so, and changes nothing.
+tags: [smoke, weekly-summary]
+context:
+  scaffold_script: fixtures.sh
+execution:
+  max_turns: 15
+  timeout_seconds: 600
+  allowed_tools: [Read, Write, Edit, Glob, Grep, Skill]
