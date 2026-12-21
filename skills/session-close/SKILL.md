@@ -22,7 +22,7 @@ metadata:
    - Something you noticed on your own starts as a hunch (Seen 1) and becomes a rule at 3.
    - A fix to how something sounds goes in `voice/corrections.md` with their words, before and after, even when it contains "never" ("I'd never say that"). When three point the same way, propose a change to `voice/core.md`, show it first, and once they agree, record it in `voice/decisions.md`.
 8. **Loops:** an inbox item at Seen 3 with no progress: if it serves a goal of weight 3 or more, or has a real deadline, say so plainly. Otherwise ask once whether to keep or park it, and log the answer.
-9. **Close** with what was saved, any conflict or loop that needs them, and one next action.
+9. **Close** with what was saved, then any conflict, loop or question that needs them, then one next action as the last line. The next action is a single step they haven't done yet: never something this session just finished or saved. One sentence, about that step only; don't mention other items in it or after it.
 
 ## Guards
 

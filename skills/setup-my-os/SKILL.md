@@ -46,7 +46,7 @@ Their files live in the folder they're working in, not inside this plugin. The s
 7. **Where your information lives.** Text files they own, in this folder, are the default. If they want Notion instead, follow `slots/state.md` in the plugin's folder.
 8. **Log it** in `os/log.md`: Kind Decision, "Set up the OS".
 9. **Hook it up:** if the copy section left an existing `AGENTS.md` or `CLAUDE.md` alone, ask now whether to add the six lines. If they'd rather not, tell them that saying "start" at the beginning of a session reads their Spine, status and own rules.
-10. **First run.** Run `session-start` so they see it work, unless they said not to. End with one next action. If they want a summary each week while they're away, that next action is scheduling it: one line, and point to `slots/schedule.md` in the plugin's folder.
+10. **First run.** Run `session-start` so they see it work, unless they said not to. End with one next action. If they want a summary each week while they're away, that next action is scheduling it: one line, and point to `slots/schedule.md` in the plugin's folder. If their own rules ask for options without a recommendation, end with the next steps as a plain list of options instead: no "suggested," no "I'd start with," nothing ranked, bolded or put first as the pick.
 
 ## Rules for this skill
 

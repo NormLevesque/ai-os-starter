@@ -27,7 +27,7 @@ A short note a person can read on their phone on Monday morning. It follows `rul
    - **The one thing** (2 lines at most): what to do this week, and the goal it serves in their words.
    - **This week:** anything with a date in the next 7 days, with the date.
    - **Decisions waiting on you:** one sentence each, with how long it has waited and your pick.
-   - **Your jobs:** one sentence. "Everything ran on schedule," or name each job that missed or stopped partway, by what it does, with how many runs were missed.
+   - **Your jobs:** one sentence. "Everything ran on schedule," or name each job that missed or stopped partway, by what it does. For a missed job, say both: that it hasn't been running (since when, if you know), and how many runs it missed.
    - **Keep or park:** one sentence per item from step 6.
    - **Also:** "<n> other open items haven't changed since last week," and anything else worth one line.
    - **Next step:** one line.
