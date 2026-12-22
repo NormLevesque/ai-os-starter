@@ -25,7 +25,7 @@ A short note a person can read on their phone on Monday morning. It follows `rul
 7. **Write** `os/summaries/<YYYY-MM-DD>.md`, in their voice for messages to them (`voice/core.md`, and the matching format in `voice/registers.md` if there is one). Under 300 words, in this order, leaving out any part that has nothing in it:
    - **Title:** "Weekly summary, <Month D, YYYY>".
    - **The one thing** (2 lines at most): what to do this week, and the goal it serves in their words.
-   - **This week:** anything with a date in the next 7 days, with the date.
+   - **This week:** anything with a date in the next 7 days, with the date written out ("Friday, December 18"), even when it's also the one thing.
    - **Decisions waiting on you:** one sentence each, with how long it has waited and your pick.
    - **Your jobs:** one sentence. "Everything ran on schedule," or name each job that missed or stopped partway, by what it does. For a missed job, say both: that it hasn't been running (since when, if you know), and how many runs it missed.
    - **Keep or park:** one sentence per item from step 6.
