@@ -29,7 +29,7 @@ A short note a person can read on their phone on Monday morning. It follows `rul
    - **Decisions waiting on you:** one sentence each, with how long it has waited and your pick.
    - **Your jobs:** one sentence. "Everything ran on schedule," or name each job that missed or stopped partway, by what it does. For a missed job, say both: that it hasn't been running (since when, if you know), and how many runs it missed.
    - **Keep or park:** one sentence per item from step 6.
-   - **Also:** "<n> other open items haven't changed since last week," and anything else worth one line.
+   - **Also:** "<n> other open items haven't changed since last week," and anything else worth one line. Count unchanged items; never name them. Parked items aren't counted or named anywhere in the summary.
    - **Next step:** one line.
 8. **Send it** where `AGENTS.md` says to, if it says so: only to the person's own address or their own page. If sending fails, the file still stands; say so on the jobs board in the Note.
 9. **Record.** Update the Already told you list: add new items, update changed ones, remove items that are done or whose date has passed. Add 1 to Seen on each inbox item the summary raised. Then set Last finished to now, Result to OK, Next due to next Monday (or the next date per its Schedule), and Note to "<n> open items, <m> jobs need a look."
