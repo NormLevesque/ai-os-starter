@@ -8,7 +8,7 @@
 - Work that runs while you're away: a weekly summary skill, a jobs board that catches work that stopped or never ran, eight ground rules for scheduled work, and a guide to scheduling it in Claude Code, the Claude app and other assistants. Setup copies the new files.
 - Two eval cases for the weekly summary: a missed job on Sam's files, and a second run starting while the first is still going.
 - Sam's example now shows a jobs board and a weekly summary.
-- Fixed, from the first full gate run: wrap-up's next action is always a step not yet done, alone on the last line; setup ends with unranked options when the person's own rules ask for no recommendation; the weekly summary says a missed job hasn't been running as well as how many runs it missed.
+- Fixed, from the first full gate run: wrap-up ends with one ask only (a question that needs their call becomes the next action; otherwise a step not yet done, alone on the last line); setup ends with unranked options when the person's own rules ask for no recommendation; the weekly summary says a missed job hasn't been running as well as how many runs it missed.
 - Product and architecture docs (`docs/product.md`, `docs/architecture.md`), kept in step with the repo by a test.
 - Wording: "text files you own" in place of "plain files."
 
